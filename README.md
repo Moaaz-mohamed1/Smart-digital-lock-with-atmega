@@ -2,6 +2,10 @@
 
 A digital door-lock simulation built on an **ATmega32A**. It opens with a **keypad PIN** or a **voice command sent from a phone over Bluetooth (HC-05)**. A 16x2 LCD shows the lock state, LEDs show open/locked, and a buzzer gives feedback.
 
+## Demo
+
+[Watch the demo video](demo.mp4)
+
 ## Features
 
 - 4-digit to 6-digit PIN from a 4x4 keypad (default PIN: `1234`, stored in EEPROM)
